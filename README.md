@@ -6,7 +6,7 @@ This repository contains the official implementation of the algorithm proposed i
 
 The repository contains the implementation and experimental components developed in support of the research presented in the paper.
 
-## ðŸ“„ Paper Details
+##  Paper Details
 
 - **Journal:** Computers, Materials & Continua (CMC)
 - **DOI:** [10.32604/cmc.2026.084063](https://doi.org/10.32604/cmc.2026.084063)
@@ -19,7 +19,7 @@ The repository contains the implementation and experimental components developed
 
 The exponential growth of cloud data centers necessitates highly efficient resource allocation and task migration strategies. This repository implements **Fuzzy-SLW**, a hybrid swarm-intelligence architecture that integrates a Mamdani fuzzy-inference pre-filter with a distributed Spark Lion-Whale Optimization (SLWO) core via Apache Spark. Evaluated utilizing the Google Cluster Trace (2019), our distributed architecture significantly improves virtual machine utilization and achieves high energy efficiency for power-constrained hyper-scale environments.
 
-## ðŸ”¬ Implementation and Reproducibility
+##  Implementation and Reproducibility
 
 This repository provides the implementation associated with the methodology and experimental evaluation presented in the published paper.
 
@@ -33,7 +33,7 @@ The code is intended to support:
 
 For results, experimental settings, methodological details, and theoretical background, please refer to the published paper.
 
-## ðŸ“ Citation
+##  Citation
 
 If you use this implementation, reproduce the experiments, or build upon the proposed Fuzzy-SLW algorithm in your research, please cite the following paper.
 ### BibTeX
@@ -53,7 +53,7 @@ If you use this implementation, reproduce the experiments, or build upon the pro
 Chauhan, N., Kaur, N., Khan, J., Jung, Y., Farman, H., Sedik, A., & Khattak, S. B. A. (2026). Hybrid Fuzzy Spark Lion Whale Algorithm for Energy-Efficient Resource Allocation and Task Migration in Cloud Data Centers. Computers, Materials & Continua. DOI: 10.32604/cmc.2026.084063
 
 
-## âš–ï¸ Code Usage and Attribution
+##  Code Usage and Attribution
 
 This repository contains the implementation associated with the research presented in the following published paper:
 
@@ -79,7 +79,7 @@ For permissions regarding commercial use, redistribution, licensing, or other us
 **Dr. Nidhika Chauhan**  
 Email: [nidhi29.chauhan@gmail.com](mailto:nidhi29.chauhan@gmail.com)
 
-## ðŸ“Œ Attribution
+##  Attribution
 
 If this repository, its implementation, algorithms, experimental methodology, or derivative work is used in a publication, thesis, technical report, software project, or other academic work, please cite the associated research paper.
 
